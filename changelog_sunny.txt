@@ -1,10 +1,8 @@
-VoltageOS 6.3
-Build Date: 11/13/2026
+VoltageOS 6.4
+Build Date: 12/14/2026
 Device Side:
- - Migrate to USB HAL 1.3.
- - Move usage of USB MTP/PTP functionality to USB F_FS driver.
- - Migrate to QTI USB Gadget AIDL HAL.
- - Ship MiuiCamera from V14.0.9.0.SKGMIXM.
+ - Platform upstream
+ - Switch to Xiaomi AIDL face unlock HAL.
+ 
 Kernel Side:
- - Backport sys_clone3() syscall fixes.
- - Disable legacy OTG support to fix wired Android Auto.
+ - version: Uprev to r18a3

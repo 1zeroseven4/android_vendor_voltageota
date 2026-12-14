@@ -4,12 +4,12 @@
       "maintainer": "ZNAIV",
       "oem": "Xiaomi",
       "device": "sunny",
-      "filename": "voltage-6.3-sunny-20261113-0153-UNOFFICIAL.zip",
-      "download": "https://sourceforge.net/projects/voltage-sunny/files/v6.3/VANILLA/voltage-6.3-sunny-20261113-0153-UNOFFICIAL.zip/download",
-      "timestamp": 1794534681,
-      "md5": "12b3dd01c72c66889a9b61dc3b71ffc2",
-      "size": 1741371779,
-      "version": "6.3"
+      "filename": "voltage-6.4-sunny-20261214-1008-UNOFFICIAL.zip",
+      "download": "https://sourceforge.net/projects/voltage-sunny/files/v6.4/VANILLA/voltage-6.4-sunny-20261214-1008-UNOFFICIAL.zip/download",
+      "timestamp": 1797241369,
+      "md5": "af0490540e8b7d9010aaccf7913c49f2",
+      "size": 1745086367,
+      "version": "6.4"
     }
   ]
 }
